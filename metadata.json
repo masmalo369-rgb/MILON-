@@ -1,0 +1,6 @@
+{
+  "name": "BISWAZ AI — Interior & Home Plan CRM",
+  "description": "Futuristic enterprise CRM & ERP command center for BISWAZ Interior & Home Plan. Design Smart. Build Better.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
